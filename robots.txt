@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://gayang-massage-note.shirts-mapo-class.xyz/sitemap.xml
 Sitemap: https://gayang-massage-note.shirts-mapo-class.xyz/sitemap-pages.xml
-
